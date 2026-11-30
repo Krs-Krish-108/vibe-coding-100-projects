@@ -45,4 +45,13 @@ Each project folder will contain only the structure needed for that project's sc
 
 See [LEARNING_SYSTEM.md](LEARNING_SYSTEM.md), [ROADMAP.md](ROADMAP.md), and [SYNC_PROTOCOL.md](SYNC_PROTOCOL.md).
 
-Notion HQ: https://app.notion.com/p/42891bd27fa88157ac25f2f5fc9ee79a
+## Notion learning workspace
+
+- [Vibe Coding HQ](https://app.notion.com/p/42891bd27fa88157ac25f2f5fc9ee79a)
+- [100-Project Tracker](https://app.notion.com/p/42891bd27fa881eb9f9be5f7e1d2a77a)
+- [Concept Mastery](https://app.notion.com/p/42891bd27fa881c98e89e42eac932d6c)
+- [Engineering Journal](https://app.notion.com/p/42891bd27fa88191b675f5acf46ae428)
+
+## Current learning state
+
+Project 001 (Personal Profile Website) is in **Planning**. Projects 002–100 are in **Backlog**. Repository scaffolding and knowledge-base setup do not count as completed project implementations or concept mastery.
